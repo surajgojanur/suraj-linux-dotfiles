@@ -45,6 +45,10 @@ MouseArea {
             warningThreshold: Config.options.bar.resources.cpuWarningThreshold
         }
 
+        NetworkSpeed {
+            Layout.leftMargin: 6
+        }
+
     }
 
     ResourcesPopup {
